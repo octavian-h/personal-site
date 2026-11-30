@@ -5,7 +5,7 @@ tags:
 - Google gadget
 - curs valutar
 - convertor valutar
-thumbnail: http://lh5.ggpht.com/_aPZ4VazRwUA/TQvO7NnhsiI/AAAAAAAAAlc/_VWJ28l177Q/s72-c/curs-si-convertor_1.3_ro.png
+thumbnail: https://lh5.ggpht.com/_aPZ4VazRwUA/TQvO7NnhsiI/AAAAAAAAAlc/_VWJ28l177Q/s72-c/curs-si-convertor_1.3_ro.png
 title: Curs si convertor valutar
 url: /2010/07/05/m-am-gandit-sa-modific-gadget-ul-curs/
 ---
@@ -15,4 +15,4 @@ un convertor valutar care te ajută să calculezi mai rapid corespondența dintr
 
 Per total gadget-ul se încarcă mai rapid și calculele pentru convertor se fac cu 4 zecimale exacte.
 
-![Curs și convertor valutar](http://lh5.ggpht.com/_aPZ4VazRwUA/TQvO7NnhsiI/AAAAAAAAAlc/_VWJ28l177Q/s800/curs-si-convertor_1.3_ro.png)
+![Curs și convertor valutar](https://lh5.ggpht.com/_aPZ4VazRwUA/TQvO7NnhsiI/AAAAAAAAAlc/_VWJ28l177Q/s800/curs-si-convertor_1.3_ro.png)

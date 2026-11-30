@@ -22,7 +22,7 @@ taxonomies:
 defaultContentLanguage: en
 languages:
   en:
-    languageName: English
+    label: English
     contentDir: content/en
     weight: 1
     params:
@@ -43,7 +43,7 @@ languages:
           weight: 3
 
   ro:
-    languageName: Română
+    label: Română
     contentDir: content/ro
     weight: 2
     params:

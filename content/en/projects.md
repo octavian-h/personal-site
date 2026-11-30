@@ -4,14 +4,19 @@ description: A list with my publised apps, libraries and contest problems.
 date: 2020-10-21
 ---
 
+## Sound Zones
+
+Automatically switch your Android phone's sound profile based on your saved places.
+[More details](/sound-zones/)
+
 ## AppCenter SDK
 
-A SDK for Flutter framework with easy to use operations for tracking events and errors in AppCenter Dashboard. 
+A SDK for Flutter framework with easy to use operations for tracking events and errors in AppCenter Dashboard.
 https://pub.dev/packages/appcenter_sdk_plus
 
 ## Asynchronous SQLite
 
-A Flutter library that provides async operations for commons SQL commands. 
+A Flutter library that provides async operations for commons SQL commands.
 https://pub.dev/packages/sqlite3_async
 
 ## Fun Dictionary
@@ -21,7 +26,8 @@ The goal of this app is to search words in English dictionaries and play word ga
 
 ## Dex Offline
 
-The goal of this app (desktop and mobile) is to find words in DEX (the Romanian language dictionary), generate Scrabble words, read word of day feed etc.
+The goal of this app (desktop and mobile) is to find words in DEX (the Romanian language dictionary), generate Scrabble words, read word of
+day feed etc.
 [More details](/dexoffline)
 
 ## Time-series math

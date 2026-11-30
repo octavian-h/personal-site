@@ -2,18 +2,20 @@
 title: Privacy policy
 date: 2020-10-21
 categories:
-- legal
+  - legal
 ---
 
 Last Updated: {{<lastModifiedDate>}}
 
 This privacy policy describes how Octavian Hasna (**"I"**) and 3rd parties services (both **"we"**)
-collect, use and share personal information of consumer users of the 
+collect, use and share personal information of consumer users of the
 [website](https://www.hasna.ro) (**"site"**) and of the following apps (**"products"**):
+
 * DexOffline
 * DexOffline Plus
 * FunDictionary
 * FunDictionary Plus
+* Sound Zones
 
 ## What we collect
 
@@ -27,49 +29,37 @@ We collect your email address and other information you directly give us when yo
 
 We automatically log information about you and your device in the following ways:
 
-| Website | |
-| :---: | :--- |
-| ✔ | view pages collected by Google Analytics: [privacy policy](https://policies.google.com/privacy), [cookie usage](https://developers.google.com/analytics/devguides/collection/analyticsjs/cookie-usage), [opt-out tool](https://tools.google.com/dlpage/gaoptout) |
+| Website |                                                                                                                                                                                                                                                                  |
+|:-------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|   ✔    | view pages collected by Google Analytics: [privacy policy](https://policies.google.com/privacy), [cookie usage](https://developers.google.com/analytics/devguides/collection/analyticsjs/cookie-usage), [opt-out tool](https://tools.google.com/dlpage/gaoptout) |
 
-| DexOffline for [Windows](https://apps.microsoft.com/detail/9N5XFPST5974) | DexOffline Plus for [Windows](https://apps.microsoft.com/detail/9NFVK1WQT472) | |
-| :---: | :---: | :--- |
-| ✔ | ✔ | view tabs collected by Visual Studio App Center: [privacy policy](https://privacy.microsoft.com) |
-| ✔ | - | ads from Vungle: [privacy policy](https://vungle.com/privacy/), ad personalization can be disabled from app |
-
-| DexOffline for [Android](https://play.google.com/store/apps/details?id=ro.hasna.dexoffline) / [macOS/iOS](https://apps.apple.com/app/id1567763970) | DexOffline Plus for [Android](https://play.google.com/store/apps/details?id=ro.hasna.dexoffline.plus) / [macOS/iOS](https://apps.apple.com/app/id1567769712) | |
-| :---: | :---: | :--- |
-| ✔ | ✔ | view tabs collected by Google Analytics for Firebase: [use policy](https://firebase.google.com/policies/analytics) |
-| ✔ | ✔ | crashes collected by Crashlytics: [data processing and security terms](https://firebase.google.com/terms/crashlytics-app-distribution-data-processing-terms) |
-| ✔ | - | ads from Google AdMob: [policies and restrictions](https://support.google.com/admob/answer/6128543) and Vungle: [privacy policy](https://vungle.com/privacy/), ad personalization can be disabled from app |
-
-| FunDictionary for [Windows](https://apps.microsoft.com/detail/9N4BCG25SSRL) | FunDictionary Plus for [Windows](https://apps.microsoft.com/detail/9PBZ02TZ9XV2) | |
-| :---: | :---: | :--- |
-| ✔ | ✔ | view tabs collected by Visual Studio App Center: [privacy policy](https://privacy.microsoft.com) |
-| ✔ | - | ads from Vungle: [privacy policy](https://vungle.com/privacy/), ad personalization can be disabled from app |
-
-| FunDictionary for [Android](https://play.google.com/store/apps/details?id=ro.hasna.fundictionary) / [macOS/iOS](https://apps.apple.com/app/id1619120887) | FunDictionary Plus for [Android](https://play.google.com/store/apps/details?id=ro.hasna.fundictionary.plus) / [macOS/iOS](https://apps.apple.com/app/id1619120905) | |
-| :---: | :---: | :--- |
-| ✔ | ✔ | view tabs collected by Google Analytics for Firebase: [use policy](https://firebase.google.com/policies/analytics) |
-| ✔ | ✔ | crashes collected by Crashlytics: [data processing and security terms](https://firebase.google.com/terms/crashlytics-app-distribution-data-processing-terms) |
-| ✔ | - | ads from Google AdMob: [policies and restrictions](https://support.google.com/admob/answer/6128543) and Vungle: [privacy policy](https://vungle.com/privacy/), ad personalization can be disabled from app |
+| Products                             | Information automatically collected                                 |
+|:-------------------------------------|:--------------------------------------------------------------------|
+| DexOffline and DexOffline Plus       | [View details](/dexoffline/#information-automatically-collected)    |
+| FunDictionary and FunDictionary Plus | [View details](/fundictionary/#information-automatically-collected) |
+| Sound Zones                          | [View details](/sound-zones/#information-automatically-collected)   |
 
 ## Use of personal information
 
 We use your personal information for the following reasons:
+
 * to operate, maintain, and improve our sites and products;
 * to respond to comments and questions and provide customer service.
 
 ## Sharing of personal information
 
 We may share personal information for the following reasons:
+
+* with the third-party services described above and on the linked product pages;
 * legal, protection, and safety purposes;
 * to comply with laws;
 * to respond to lawful requests and legal processes.
 
 ## Data Retention
 
-I will not retain the personal information beyond the resolution of the support request or other correspondence. Refer
-to the above 3rd parties services for their data retention policies.
+I will not retain personal information provided in a support request or other correspondence beyond its resolution.
+Refer to [Google's privacy policy](https://policies.google.com/privacy) for website analytics retention, and to the
+linked product pages above for product-specific retention details.
 
 ## Children’s Privacy
 
