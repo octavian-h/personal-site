@@ -12,11 +12,12 @@ date: 2026-12-13
 | Filter by period, category and keyword                                               |                     ✔                     |
 | Event images, details and links to the event and ticket pages                        |                     ✔                     |
 | The last downloaded events are available offline                                     |                     ✔                     |
+| Romanian or English display language                                                 |                     ✔                     |
 | Light, dark or system theme                                                          |                     ✔                     |
 | Web                                                                                  | [kallio.hasna.ro](https://kallio.hasna.ro) |
 
 Categories include film, theater, opera, ballet, concerts, stand-up, festivals, kids, museums and exhibitions and sport.
-The app is available in Romanian.
+The app is available in Romanian and English; event titles and descriptions are shown as published by the sources.
 
 ## Support
 
@@ -24,11 +25,10 @@ If you have any questions or suggestions about the app, do not hesitate to conta
 
 ## Notes
 
-Events are collected from the public websites of Opera Națională Cluj, Opera
-Maghiară Cluj, Teatrul Național Cluj, Teatrul Maghiar Cluj, Filarmonica
-Transilvania, Academia de Muzică Cluj, Casa Tranzit, Reactor de creație și
-experiment, Eventbook, bilete.ro, ProTicket and Entertix. Availability and
-details of events depend on these sources; always check the event page before
+Events are collected from the public websites of local cultural institutions
+and ticketing platforms: Opera Națională Cluj, Opera Maghiară Cluj,
+Teatrul Național Cluj, Teatrul Maghiar Cluj, Filarmonica Transilvania, Academia
+de Muzică Cluj, etc. Availability and details of events depend on these sources; always check the event page before
 attending. Kallio is not affiliated with any of these institutions or platforms.
 
 ## Information Automatically Collected
