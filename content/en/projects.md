@@ -4,6 +4,11 @@ description: A list with my publised apps, libraries and contest problems.
 date: 2020-10-21
 ---
 
+## Kallio
+
+Discover cultural events in Cluj-Napoca, such as films, theatre, opera, ballet and concerts, in one place.
+[More details](/kallio/)
+
 ## Sound Zones
 
 Automatically switch your Android phone's sound profile based on your saved places.

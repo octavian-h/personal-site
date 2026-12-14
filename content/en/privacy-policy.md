@@ -16,6 +16,7 @@ collect, use and share personal information of consumer users of the
 * FunDictionary
 * FunDictionary Plus
 * Sound Zones
+* Kallio
 
 ## What we collect
 
@@ -38,6 +39,7 @@ We automatically log information about you and your device in the following ways
 | DexOffline and DexOffline Plus       | [View details](/dexoffline/#information-automatically-collected)    |
 | FunDictionary and FunDictionary Plus | [View details](/fundictionary/#information-automatically-collected) |
 | Sound Zones                          | [View details](/sound-zones/#information-automatically-collected)   |
+| Kallio                               | [View details](/kallio/#information-automatically-collected)        |
 
 ## Use of personal information
 
